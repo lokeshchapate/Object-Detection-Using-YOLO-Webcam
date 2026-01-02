@@ -3,9 +3,9 @@ import numpy as np
 import time
 
 # Load Yolo
-net = cv2.dnn.readNet(r"c:\Users\Vignesh\Desktop\object detection final - Copy\Object Identification\weight\yolov3-tiny.weights", r"c:\Users\Vignesh\Desktop\object detection final - Copy\Object Identification\cfg\yolov3-tiny.cfg")
+net = cv2.dnn.readNet(r"D:\Downloads\Microsoft VS Code\object detection\Object Identification\weight\yolov3-tiny.weights", r"D:\Downloads\Microsoft VS Code\object detection\Object Identification\cfg\yolov3-tiny.cfg")
 classes = []
-with open(r"c:\Users\Vignesh\Desktop\object detection final - Copy\Object Identification\YOLO-Real-Time-Object-Detection-master\coco.names", "r") as f:
+with open(r"D:\Downloads\Microsoft VS Code\object detection\Object Identification\YOLO-Real-Time-Object-Detection-master\coco.names", "r") as f:
     classes = [line.strip() for line in f.readlines()]
 layer_names = net.getLayerNames()
 output_layers = [layer_names[i - 1] for i in net.getUnconnectedOutLayers()]
@@ -14,7 +14,7 @@ colors = np.random.uniform(0, 255, size=(len(classes), 3))
 # Loading image
 
 # cap = cv2.VideoCapture("sample_video.mp4")
-cap = cv2.VideoCapture(r"c:\Users\Vignesh\Desktop\object detection final - Copy\Object Identification\YOLO-Real-Time-Object-Detection-master\uk.mp4")
+cap = cv2.VideoCapture(r"D:\Downloads\Microsoft VS Code\object detection\Object Identification\YOLO-Real-Time-Object-Detection-master\uk.mp4")
 if not cap.isOpened():
     print("Error: Could not open video source.")
     exit()
