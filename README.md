@@ -100,4 +100,4 @@ The system can detect 80 different object classes including:
 
 ## Author
 
-Vignesh - Object Detection Project
+Lokesh Chapate - Object Detection Project
